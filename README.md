@@ -5,10 +5,12 @@
 ## Publications
 
 **SEF: A Multi-Agent Orchestration Framework for Parallel SDLC Execution**
+
 Mishtert T. Preprint, Zenodo, 2026.
 DOI: [https://doi.org/10.5281/zenodo.18410037](https://doi.org/10.5281/zenodo.18410037)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18410037.svg)](https://doi.org/10.5281/zenodo.18410037)
 
-To cite this work, use the "Cite this repository" button on this page or the
+To cite this work, use the "Cite this repository" button on the
+[repository page](https://github.com/Mishtert/Mishtert) or the
 [Zenodo record](https://doi.org/10.5281/zenodo.18410037).
