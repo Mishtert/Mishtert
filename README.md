@@ -11,6 +11,8 @@ DOI: [https://doi.org/10.5281/zenodo.18410037](https://doi.org/10.5281/zenodo.18
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18410037.svg)](https://doi.org/10.5281/zenodo.18410037)
 
+Companion repository: [Mishtert/sef-paper](https://github.com/Mishtert/sef-paper) (paper source and calibration datasets).
+
 To cite this work, use the "Cite this repository" button on the
 [repository page](https://github.com/Mishtert/Mishtert) or the
 [Zenodo record](https://doi.org/10.5281/zenodo.18410037).
